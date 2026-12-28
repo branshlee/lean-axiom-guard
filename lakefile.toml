@@ -1,0 +1,16 @@
+name = "lean_axiom_guard"
+version = "0.1.0"
+defaultTargets = ["AxiomGuard", "Tests", "guard"]
+
+[[lean_lib]]
+name = "AxiomGuard"
+globs = ["AxiomGuard.+"]
+
+[[lean_lib]]
+name = "Tests"
+globs = ["Tests.+"]
+
+[[lean_exe]]
+name = "guard"
+root = "AxiomGuard.Main"
+supportInterpreter = true

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "tool_version": "0.1.0",
+  "lean_toolchain": "leanprover/lean4:v4.30.0",
+  "default_policy": "DENY",
+  "global_allowed_axioms": [
+    "propext"
+  ],
+  "per_target_allowed_axioms": {},
+  "forbidden_axioms": [
+    "sorryAx"
+  ],
+  "assumptions_note": "Synthetic example policy for lean-axiom-guard v0.1. Allows ONLY 'propext' explicitly; 'Quot.sound', 'Classical.choice', 'sorryAx', custom axioms, and Lean 4.30.0 '*.native_decide.ax_*' compiler axioms remain DENIED by default."
+}
