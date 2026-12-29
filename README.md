@@ -1,5 +1,7 @@
 # `lean-axiom-guard`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25734573.svg)](https://doi.org/10.5281/zenodo.25734573)
+
 A standalone, fail-closed transitive axiom auditor for **Lean 4** (`leanprover/lean4:v4.30.0`, zero third-party Lake dependencies).
 
 `lean-axiom-guard` loads compiled Lean 4 modules, walks the exact transitive kernel axiom closure of every declared target theorem via `Lean.collectAxioms`, enforces a strict default-deny JSON allowlist, and emits a deterministic, input-bound JSON audit report.
@@ -61,7 +63,13 @@ Optional repeatable flags: `--module <ModuleName>` (merges additional modules in
 - **DOES NOT** prove that theorem statements match user intent or external specifications.
 - **DOES NOT** detect runtime-only overrides (`@[implemented_by]`, `@[extern]`, `unsafe` IO definitions) that do not appear in kernel proof terms.
 - **DOES NOT** provide built-in OS container isolation; untrusted Lean projects MUST be compiled and audited in an external network-disabled sandbox/container.
-- **Verified Environment (v0.1.0):** Verified offline on `macOS arm64` with `leanprover/lean4:v4.30.0` (`Lake 5.0.0`), passing `17/17` Lake build jobs and `27/27` CLI tests on independent synthetic fixtures. Linux container isolation has not been tested in this release.
+- **Verified Environment (v0.1.0):** Verified offline on `macOS arm64` and `Debian 13 Linux arm64` (under network-isolated `unshare --net` namespaces) with `leanprover/lean4:v4.30.0` (`Lake 5.0.0`), passing `17/17` Lake build jobs and `27/27` CLI tests on independent synthetic fixtures.
+
+## Citation & Permanent Archive
+
+- **v0.1.0 Permanent DOI (Zenodo):** [`10.5281/zenodo.25734573`](https://doi.org/10.5281/zenodo.25734573)
+- **All-Versions Concept DOI:** [`10.5281/zenodo.25734572`](https://doi.org/10.5281/zenodo.25734572)
+- See [CITATION.cff](CITATION.cff) for structured citation metadata.
 
 ## License
 

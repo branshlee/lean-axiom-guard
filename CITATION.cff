@@ -3,9 +3,18 @@ title: "lean-axiom-guard"
 message: "If you use this software, please cite it using the metadata from this file."
 type: software
 version: "0.1.0"
+date-released: "2026-12-29"
+doi: "10.5281/zenodo.25734573"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25734573"
+    description: "Zenodo permanent archive for v0.1.0"
+  - type: doi
+    value: "10.5281/zenodo.25734572"
+    description: "Zenodo concept DOI representing all versions"
 license: "MIT OR Apache-2.0"
-repository-code: "https://github.com/branshLEE/lean-axiom-guard"
+repository-code: "https://github.com/branshlee/lean-axiom-guard"
 authors:
   - family-names: "Lee"
     given-names: "Bransh"
-    alias: "branshLEE"
+    alias: "branshlee"
